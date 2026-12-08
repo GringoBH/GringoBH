@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there, i´m Lucas.
 
-<!--
-**GringoBH/GringoBH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de desenvolvimento full stack, em transição de carreira para programação.
 
-Here are some ideas to get you started:
+## Tecnologias
+- Python
+- HTML, CSS e JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+-**App de finanças** - gerenciador de finanças pessoais com API da OpenAI
+
+## Contato
+-[Linkedin] (https://www.linkedin.com/in/lucas-ferreira-264643299/)
